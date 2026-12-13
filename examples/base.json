@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "campaign": "harbor/main",
+  "history": [
+    {"scene": 1, "revision": 4, "summary": "The bell rings across the harbor."},
+    {"scene": 2, "revision": 5, "summary": "A courier arrives with a sealed note."}
+  ]
+}
